@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <div class="layout">
+
+    <input type="checkbox" id="menu-toggle">
+
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-mark">A</div>
+        <span>AdminPro</span>
+      </div>
+
+      <ul class="nav">
+        <li><a href="#" class="active">🏠 <span>Dashboard</span></a></li>
+        <li><a href="#">🛒 <span>Orders</span></a></li>
+        <li><a href="#">👥 <span>Customers</span></a></li>
+        <li><a href="#">📦 <span>Products</span></a></li>
+        <li><a href="#">📊 <span>Reports</span></a></li>
+        <li><a href="#">⚙️ <span>Settings</span></a></li>
+      </ul>
+
+      <div class="sidebar-bottom">
+        <strong>Need help?</strong>
+        Check our docs or contact support.
+      </div>
+    </aside>
+
+    <header class="header">
+      <label for="menu-toggle" class="menu-btn">☰</label>
+
+      <div class="search">
+        🔍 <input type="text" placeholder="Search orders, customers...">
+      </div>
+
+      <div class="profile">
+        <div class="bell">🔔</div>
+        <div class="profile-name">
+          <strong>HARI DASS V</strong><br>
+          <small>Administrator</small>
+        </div>
+        <div class="avatar">HD</div>
+      </div>
+    </header>
+
+    <main class="main">
+
+      <div class="page-title">
+        <h1>Dashboard</h1>
+        <p>Here is what happened in your store today.</p>
+      </div>
+
+      <section class="cards">
+        <div class="card">
+          <div>
+            <p>Total revenue</p>
+            <h2>₹4,82,500</h2>
+            <span class="change">▲ 12.5% this month</span>
+          </div>
+          <div class="card-icon">💰</div>
+        </div>
+
+        <div class="card blue">
+          <div>
+            <p>New orders</p>
+            <h2>1,284</h2>
+            <span class="change">▲ 8.2% this month</span>
+          </div>
+          <div class="card-icon">🛒</div>
+        </div>
+
+        <div class="card amber">
+          <div>
+            <p>Customers</p>
+            <h2>8,946</h2>
+            <span class="change">▲ 3.1% this month</span>
+          </div>
+          <div class="card-icon">👥</div>
+        </div>
+
+        <div class="card red">
+          <div>
+            <p>Refunds</p>
+            <h2>47</h2>
+            <span class="change down">▼ 2.4% this month</span>
+          </div>
+          <div class="card-icon">↩️</div>
+        </div>
+      </section>
+
+      <section class="content-grid">
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Recent orders</h3>
+            <button class="btn">View all</button>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Order ID</th>
+                  <th>Customer</th>
+                  <th>Date</th>
+                  <th>Amount</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>#10234</td>
+                  <td>Arun Kumar</td>
+                  <td>06 Dec 2026</td>
+                  <td>₹2,450</td>
+                  <td><span class="badge done">Completed</span></td>
+                </tr>
+                <tr>
+                  <td>#10233</td>
+                  <td>Meena Iyer</td>
+                  <td>06 Dec 2026</td>
+                  <td>₹1,180</td>
+                  <td><span class="badge pending">Pending</span></td>
+                </tr>
+                <tr>
+                  <td>#10232</td>
+                  <td>Rahul Verma</td>
+                  <td>05 Dec 2026</td>
+                  <td>₹5,999</td>
+                  <td><span class="badge done">Completed</span></td>
+                </tr>
+                <tr>
+                  <td>#10231</td>
+                  <td>Sneha Nair</td>
+                  <td>05 Dec 2026</td>
+                  <td>₹890</td>
+                  <td><span class="badge failed">Failed</span></td>
+                </tr>
+                <tr>
+                  <td>#10230</td>
+                  <td>Karthik Raj</td>
+                  <td>04 Dec 2026</td>
+                  <td>₹3,275</td>
+                  <td><span class="badge done">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Recent activity</h3>
+          </div>
+
+          <ul class="activity">
+            <li>
+              <div class="dot">🛒</div>
+              <div>
+                <p>New order #10234 received</p><small>2 minutes ago</small>
+              </div>
+            </li>
+            <li>
+              <div class="dot">👤</div>
+              <div>
+                <p>Neha Gupta created an account</p><small>25 minutes ago</small>
+              </div>
+            </li>
+            <li>
+              <div class="dot">⚠️</div>
+              <div>
+                <p>Payment failed for order #10231</p><small>1 hour ago</small>
+              </div>
+            </li>
+            <li>
+              <div class="dot">📦</div>
+              <div>
+                <p>Wireless Mouse is low on stock</p><small>3 hours ago</small>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+      </section>
+
+      <section class="stats">
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Weekly sales</h3>
+          </div>
+          <div class="bars">
+            <div class="bar" style="height: 45%;"></div>
+            <div class="bar" style="height: 70%;"></div>
+            <div class="bar" style="height: 55%;"></div>
+            <div class="bar" style="height: 90%;"></div>
+            <div class="bar" style="height: 65%;"></div>
+            <div class="bar" style="height: 80%;"></div>
+            <div class="bar" style="height: 40%;"></div>
+          </div>
+          <div class="bar-labels">
+            <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span>
+            <span>Fri</span><span>Sat</span><span>Sun</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Traffic sources</h3>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>Search</span><span>62%</span></div>
+            <div class="track">
+              <div class="fill" style="width: 62%;"></div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>Social media</span><span>48%</span></div>
+            <div class="track">
+              <div class="fill blue" style="width: 48%;"></div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>Direct</span><span>35%</span></div>
+            <div class="track">
+              <div class="fill amber" style="width: 35%;"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel">
+          <div class="panel-head">
+            <h3>Monthly goal</h3>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>Revenue target</span><span>78%</span></div>
+            <div class="track">
+              <div class="fill" style="width: 78%;"></div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>New customers</span><span>56%</span></div>
+            <div class="track">
+              <div class="fill blue" style="width: 56%;"></div>
+            </div>
+          </div>
+
+          <div class="progress">
+            <div class="progress-top"><span>Support tickets closed</span><span>91%</span></div>
+            <div class="track">
+              <div class="fill amber" style="width: 91%;"></div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 AdminPro. All rights reserved.</p>
+      <nav>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+        <a href="#">Support</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+
+</html>
